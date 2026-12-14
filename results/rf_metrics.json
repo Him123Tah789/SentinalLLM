@@ -1,0 +1,17 @@
+{
+  "RandomForest": {
+    "Task_1_Binary": {
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1": 1.0
+    },
+    "Task_2_Multiclass": {
+      "Accuracy": 1.0,
+      "Macro_F1": 1.0
+    },
+    "Task_3_MITRE": {
+      "Accuracy": null,
+      "Macro_F1": null
+    }
+  }
+}

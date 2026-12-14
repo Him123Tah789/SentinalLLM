@@ -1,0 +1,6752 @@
+[
+  {
+    "event_id": "EVT-04964",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-00158",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "PortScan",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01472",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03812",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-04063",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-03836",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-01790",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03622",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-02213",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-00510",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01709",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02060",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-03826",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-00720",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04456",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-02378",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-03352",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "PortScan",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-02603",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04467",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-00592",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01779",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-04665",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-03374",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-02573",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-04130",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-03793",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-02795",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-02662",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-00885",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02624",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "FTP-Patator",
+    "pred_category": "Normal",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-00308",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04748",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-00125",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-00027",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02224",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02888",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-03995",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-04352",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-04812",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-04378",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-02752",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "SSH-Patator",
+    "pred_category": "Normal",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-00636",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00269",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "PortScan",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-02007",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-04721",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "PortScan",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-04587",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-02870",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-00360",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00491",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03026",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-04437",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-04553",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1498",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02696",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "PortScan",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-01711",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-04232",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-02085",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "PortScan",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-01312",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01964",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03483",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-04379",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-00099",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02027",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-04892",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "PortScan",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-01933",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-00804",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03234",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "SSH-Patator",
+    "pred_category": "Normal",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-04229",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-00523",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03194",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-02183",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02739",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02388",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-01199",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01576",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00556",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04988",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1498",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00935",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01418",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04936",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-03323",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-04760",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-03819",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-02822",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-00910",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01772",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00409",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-00780",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03198",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-01337",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03293",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-00587",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04186",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-00891",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "PortScan",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-01525",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-03786",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-04949",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-04176",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-04864",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-02409",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "PortScan",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02997",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "PortScan",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03033",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-02702",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-01591",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-03253",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-03445",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-02319",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-01477",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02164",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02089",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-01256",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04829",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-00865",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-04634",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-01321",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04187",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-03496",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-02012",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "FTP-Patator",
+    "pred_category": "Normal",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-03188",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-04241",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-01857",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00065",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04356",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00362",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01056",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03150",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-04396",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-04774",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-01243",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00917",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "PortScan",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-00745",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00892",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-04024",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-02867",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-04480",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-01968",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00215",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03415",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-03648",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02171",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02442",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02559",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-03886",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-00861",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02615",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-00198",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00020",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-04436",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-04641",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-01281",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00898",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03522",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "PortScan",
+    "pred_category": "Normal",
+    "true_mitre": "T1046",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02936",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-01815",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "PortScan",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-04041",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-00672",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04032",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-04545",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-04345",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-02272",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-00292",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01296",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "PortScan",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04883",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1498",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04616",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "PortScan",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-03158",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "SSH-Patator",
+    "pred_category": "Normal",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01435",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02633",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-00483",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03949",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-03825",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01594",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02235",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-04474",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-04502",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-02542",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02545",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "FTP-Patator",
+    "pred_category": "Normal",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00337",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "PortScan",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03883",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-03751",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-02132",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "FTP-Patator",
+    "pred_category": "Normal",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-03015",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-03305",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-01821",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04742",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-02707",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-03355",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-02137",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-01883",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00534",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03121",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-02005",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-01835",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02364",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-00939",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03820",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04143",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-02857",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "PortScan",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02510",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-00429",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "PortScan",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-03138",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-03513",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-02046",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-03370",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-03930",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-02105",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-03392",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-03257",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-03126",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-00529",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04048",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-04420",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-03367",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-04078",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "PortScan",
+    "pred_category": "Normal",
+    "true_mitre": "T1046",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03803",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-02503",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-01689",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-02846",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-03309",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-03612",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-01884",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03676",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-03118",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-00016",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00352",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-03298",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-00275",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-01328",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-03896",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-00590",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-04285",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "PortScan",
+    "true_mitre": "T1498",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01642",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03279",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-00684",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00447",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-04908",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-03032",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-01293",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03152",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-04532",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02817",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-01549",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00570",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-04219",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "PortScan",
+    "pred_category": "Normal",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-00348",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02549",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "FTP-Patator",
+    "pred_category": "Normal",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04452",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-03302",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-04888",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-00466",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00036",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-01112",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "PortScan",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02349",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-03759",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-03277",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-00883",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01999",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-01111",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-00973",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01245",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-00947",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04290",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-01987",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04565",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-04254",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-01837",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04818",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "DoS Hulk",
+    "pred_category": "Normal",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-03573",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-01882",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-01030",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-01771",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04580",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-00588",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01911",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00028",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04898",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-00078",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02053",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-01804",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03502",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-04042",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-01630",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03359",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-04312",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "DoS Hulk",
+    "pred_category": "Normal",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-01593",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01246",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01229",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02679",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "PortScan",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02896",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-04244",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-01567",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00213",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01460",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03458",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "PortScan",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-02638",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-00155",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01741",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01966",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00754",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03530",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-03479",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-04129",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-03063",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-01678",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "PortScan",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-04637",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-04380",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "PortScan",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02525",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-01787",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00453",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03111",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-03958",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1046",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02252",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-04738",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-02915",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-02193",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-04237",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-04164",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-03044",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-00574",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01349",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-03252",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "SSH-Patator",
+    "pred_category": "Normal",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-01219",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00760",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-04239",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-04330",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-04623",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-00193",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03897",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-01812",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04397",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-02144",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-03165",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "SSH-Patator",
+    "pred_category": "Normal",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03802",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-02108",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-01153",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "PortScan",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-00531",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00866",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-02609",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-03683",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-04660",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-03134",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "SSH-Patator",
+    "pred_category": "Normal",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-02860",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "PortScan",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00751",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-02102",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-01367",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04001",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-00128",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00984",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04726",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-01083",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00413",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04469",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "DoS Hulk",
+    "pred_category": "Normal",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-04652",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02749",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-04800",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-02222",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "FTP-Patator",
+    "pred_category": "Normal",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02836",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-04890",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-01144",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04651",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-00526",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-01918",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02984",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04547",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-04538",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-02694",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-04027",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-03232",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-01076",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-00894",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03206",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-01143",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-01810",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03053",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-01140",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-00034",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03115",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-04195",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-04483",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-02328",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-02733",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00151",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00488",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01871",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01562",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "PortScan",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02991",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-00383",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01216",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "PortScan",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-04954",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-01699",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04251",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-04647",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-04628",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "PortScan",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02074",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02033",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-04896",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-02242",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-01098",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02002",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02336",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-00121",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04503",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-04944",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "DoS Hulk",
+    "pred_category": "Normal",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-02968",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-04409",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-01259",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02841",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-04216",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-04060",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-00085",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00606",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-03052",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "PortScan",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04867",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-04181",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-01522",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02045",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-04597",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-03756",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-02025",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02165",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-01677",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02211",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02687",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-03350",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "SSH-Patator",
+    "pred_category": "Normal",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01380",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "PortScan",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-00241",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-03214",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-02267",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02979",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-04194",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-00101",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-04635",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-01839",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00971",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00836",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04341",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "PortScan",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-01142",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-02280",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-04759",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-02039",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "PortScan",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-03709",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "PortScan",
+    "pred_category": "Normal",
+    "true_mitre": "T1046",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01606",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-04519",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-02302",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-03665",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-00993",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02661",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-03983",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-01269",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00792",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-03256",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-04151",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-00571",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00426",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-02375",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-03610",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00374",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "PortScan",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-01935",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00849",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-01798",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03942",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1046",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04796",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-01478",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-04035",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-00946",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01364",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03940",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-01880",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02623",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-02066",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-00023",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00743",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-00287",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "PortScan",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-01198",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02047",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-03697",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-03764",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-02814",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-00317",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00855",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-03636",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-02256",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-01889",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-02238",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02092",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-04159",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1046",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04384",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "DoS Hulk",
+    "pred_category": "Normal",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-00421",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-03842",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-01170",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-04520",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-00327",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "PortScan",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-01285",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-03564",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-00713",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04211",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-01723",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-01765",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-01439",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02579",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02042",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "FTP-Patator",
+    "pred_category": "Normal",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-00692",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02512",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01176",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01624",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "PortScan",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04508",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-04593",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-02674",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-00071",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03937",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "PortScan",
+    "pred_category": "Normal",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-00114",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00575",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-01137",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01035",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01547",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02760",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01559",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00006",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01092",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02473",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-03005",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-04166",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-01317",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01847",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-04052",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-01901",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02445",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-03524",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-04168",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-00749",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01339",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01009",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03407",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-02755",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "SSH-Patator",
+    "pred_category": "Normal",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-01649",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04066",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "PortScan",
+    "pred_category": "Normal",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-04650",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-03902",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-04282",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-02986",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-00260",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "PortScan",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-03637",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-04039",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03473",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-02713",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-01284",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-00223",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02926",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-04884",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-04526",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-04629",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-04090",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-02391",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-01147",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00520",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "PortScan",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-02206",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "PortScan",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-04842",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02290",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-04702",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00661",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03229",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-04711",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "PortScan",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-04034",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-03911",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-03316",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-00951",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03704",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-03734",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-03703",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-03617",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-01914",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-01493",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00425",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00454",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02788",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-03368",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-00870",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03595",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-00185",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01766",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-02440",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-04496",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-04400",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "DoS Hulk",
+    "pred_category": "Normal",
+    "true_mitre": "T1498",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01770",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-00382",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-01683",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02897",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-04076",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-01150",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "PortScan",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-02325",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "PortScan",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-01936",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-00307",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03242",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "PortScan",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-03543",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02000",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "PortScan",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-00515",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02769",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-03740",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-01327",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-04598",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-01208",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00703",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02650",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "PortScan",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01136",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02373",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-00364",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01405",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02790",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-04046",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-00386",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-04214",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-03163",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-04349",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-01912",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-01218",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02299",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02041",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-01389",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02996",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-04982",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-04263",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-00579",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01627",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-04622",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-03060",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-00773",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "PortScan",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01016",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03601",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "PortScan",
+    "pred_category": "Normal",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-02884",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-02771",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-00970",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04441",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-03484",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-00273",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-04626",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-00886",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01486",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03662",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "PortScan",
+    "pred_category": "Normal",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-03670",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-04567",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-04192",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-02077",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-03204",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-02666",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-03874",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-04734",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "PortScan",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-03064",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-00974",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-00725",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "PortScan",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-02469",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-04450",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-01947",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01014",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-00899",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00796",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00956",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04850",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "DoS Hulk",
+    "pred_category": "Normal",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-04791",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-02684",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-01447",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01633",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "PortScan",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-03853",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-01778",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "PortScan",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02681",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02902",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-02449",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "FTP-Patator",
+    "pred_category": "Normal",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-03393",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-01394",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-00687",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04752",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "DoS Hulk",
+    "pred_category": "Normal",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-03552",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-04447",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-04710",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "DoS Hulk",
+    "pred_category": "Normal",
+    "true_mitre": "T1498",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02421",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01004",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02934",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-02711",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02523",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "PortScan",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-01838",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-03509",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-03354",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04913",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-03785",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-01441",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-02889",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "SSH-Patator",
+    "pred_category": "Normal",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-01680",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "PortScan",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-00690",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04439",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-01201",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00477",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02730",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-03119",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-01168",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-00110",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03050",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-00089",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02014",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-02837",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-00906",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "PortScan",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-02052",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-01878",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00931",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00284",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04148",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-02458",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-03220",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-01458",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-03432",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-01993",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01533",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-04248",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-01453",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02467",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "FTP-Patator",
+    "pred_category": "Normal",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-00762",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01682",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-04464",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-02068",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-01939",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03431",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01125",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "PortScan",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01326",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-00569",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-00548",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-04089",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-04920",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-03681",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-01241",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01853",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-01033",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-03521",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-03322",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-00207",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02832",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-01561",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03084",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-04491",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-04816",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "DoS Hulk",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1498",
+    "pred_mitre": "T1498"
+  },
+  {
+    "event_id": "EVT-04188",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "DoS Hulk",
+    "true_mitre": "T1046",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03403",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "SSH-Patator",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-00808",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-03857",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-02484",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  },
+  {
+    "event_id": "EVT-00205",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00310",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-00778",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-01347",
+    "true_binary": 0,
+    "pred_binary": 1,
+    "true_category": "Normal",
+    "pred_category": "SSH-Patator",
+    "true_mitre": "N/A",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-01618",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-03553",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "PortScan",
+    "pred_category": "PortScan",
+    "true_mitre": "T1046",
+    "pred_mitre": "T1046"
+  },
+  {
+    "event_id": "EVT-00503",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02872",
+    "true_binary": 1,
+    "pred_binary": 0,
+    "true_category": "SSH-Patator",
+    "pred_category": "Normal",
+    "true_mitre": "T1110.001",
+    "pred_mitre": "T1110.001"
+  },
+  {
+    "event_id": "EVT-01681",
+    "true_binary": 0,
+    "pred_binary": 0,
+    "true_category": "Normal",
+    "pred_category": "Normal",
+    "true_mitre": "N/A",
+    "pred_mitre": "N/A"
+  },
+  {
+    "event_id": "EVT-02182",
+    "true_binary": 1,
+    "pred_binary": 1,
+    "true_category": "FTP-Patator",
+    "pred_category": "FTP-Patator",
+    "true_mitre": "T1110.002",
+    "pred_mitre": "T1110.002"
+  }
+]

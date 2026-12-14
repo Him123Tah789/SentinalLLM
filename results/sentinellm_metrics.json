@@ -1,0 +1,19 @@
+{
+  "SentinelLLM": {
+    "Task_1_Binary": {
+      "F1": 0.9322799097065463
+    },
+    "Task_2_Multiclass": {
+      "Accuracy": 0.92,
+      "Macro_F1": 0.92663464203631
+    },
+    "Task_3_MITRE": {
+      "Accuracy": 0.9222222222222223
+    },
+    "Human_Evaluation": {
+      "Grounding_Score": 0.9820478723404256,
+      "Report_Quality": 4.585098620682739,
+      "Validation_Fail_Rate": 0.07199999999999995
+    }
+  }
+}

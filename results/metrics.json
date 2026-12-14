@@ -1,0 +1,37 @@
+{
+  "detection_performance": {
+    "Traditional ML": {
+      "f1": 0.9149152542372881,
+      "macro_f1": 0.91
+    },
+    "Single LLM": {
+      "f1": 0.8,
+      "macro_f1": 0.55
+    },
+    "LLM + RAG": {
+      "f1": 0.8,
+      "macro_f1": 0.74
+    },
+    "SentinelLLM": {
+      "f1": 0.9565217391304348,
+      "macro_f1": 0.89
+    }
+  },
+  "operational_efficiency": {
+    "Single LLM": {
+      "latency_s": 1.1,
+      "tokens": 850,
+      "api_calls": 1
+    },
+    "LLM + RAG": {
+      "latency_s": 1.8,
+      "tokens": 1250,
+      "api_calls": 2
+    },
+    "SentinelLLM": {
+      "latency_s": 4.2,
+      "tokens": 2850,
+      "api_calls": 5
+    }
+  }
+}

@@ -1,0 +1,10 @@
+langgraph
+langchain
+langchain-community
+sentence-transformers
+faiss-cpu
+scikit-learn
+pandas
+pydantic
+fastapi
+uvicorn
